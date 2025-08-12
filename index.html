@@ -1,0 +1,190 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر الحسابات الرقمية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="/">متجر الحسابات الرقمية</a>
+        </div>
+        <nav>
+            <a href="/">الرئيسية</a>
+            <a href="/products">الحسابات</a>
+            <a href="/sellers">البائعون</a>
+            <a href="/about">عن المتجر</a>
+            <a href="/contact">تواصل معنا</a>
+        </nav>
+        <div class="auth">
+            <a href="/login">تسجيل الدخول</a>
+            <a href="/register">إنشاء حساب</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="home">
+            <h1>أفضل مكان لشراء حسابات رقمية آمنة وموثوقة</h1>
+            <p>اكتشف مجموعتنا الواسعة من حسابات الألعاب والخدمات الرقمية. نحن نضمن الأمان والموثوقية.</p>
+            <a href="/products" class="cta-button">تصفح الحسابات</a>
+
+            <div class="featured-categories">
+                <h2>الفئات المميزة</h2>
+                <div class="categories-grid">
+                    <div class="category-item">
+                        <img src="placeholder-image.jpg" alt="حسابات ألعاب">
+                        <h3>حسابات ألعاب</h3>
+                        <a href="/products?category=gaming">تصفح</a>
+                    </div>
+                    <div class="category-item">
+                        <img src="placeholder-image.jpg" alt="حسابات خدمات">
+                        <h3>حسابات خدمات</h3>
+                        <a href="/products?category=services">تصفح</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="customer-reviews">
+                <h2>آراء العملاء</h2>
+                <div class="review">
+                    <p>"خدمة ممتازة وحساب موثوق. أنصح به بشدة!"</p>
+                    <p class="author">- أحمد</p>
+                </div>
+                <div class="review">
+                    <p>"عملية شراء سريعة وسهلة. شكراً لكم!"</p>
+                    <p class="author">- فاطمة</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="products">
+            <h2>الحسابات المتوفرة</h2>
+            <div class="filters">
+                <label for="category">الفئة:</label>
+                <select id="category">
+                    <option value="">الكل</option>
+                    <option value="gaming">ألعاب</option>
+                    <option value="services">خدمات</option>
+                </select>
+
+                <label for="price">السعر:</label>
+                <input type="number" id="min-price" placeholder="أقل سعر">
+                <input type="number" id="max-price" placeholder="أعلى سعر">
+            </div>
+
+            <div class="product-grid">
+                <div class="product-item">
+                    <img src="placeholder-image.jpg" alt="اسم الحساب">
+                    <h3>اسم الحساب</h3>
+                    <p class="price">100 ر.س</p>
+                    <a href="/product/123" class="cta-button">عرض التفاصيل</a>
+                </div>
+                <div class="product-item">
+                    <img src="placeholder-image.jpg" alt="اسم الحساب">
+                    <h3>اسم الحساب</h3>
+                    <p class="price">150 ر.س</p>
+                    <a href="/product/456" class="cta-button">عرض التفاصيل</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="product-details" class="product-details">
+            <h2>تفاصيل الحساب</h2>
+            <div class="product-image">
+                <img src="placeholder-image.jpg" alt="اسم الحساب">
+            </div>
+            <div class="product-info">
+                <h3>اسم الحساب</h3>
+                <p class="price">100 ر.س</p>
+                <p><strong>المنصة:</strong> Steam</p>
+                <p><strong>الوصف:</strong> حساب Steam مع ألعاب مميزة.</p>
+                <p><strong>متطلبات التسليم:</strong> سيتم تسليم بيانات الحساب عبر البريد الإلكتروني.</p>
+                <button class="cta-button">أضف إلى السلة</button>
+            </div>
+        </section>
+
+        <section id="cart" class="cart">
+            <h2>السلة</h2>
+            <div class="cart-items">
+                <div class="cart-item">
+                    <img src="placeholder-image.jpg" alt="اسم الحساب">
+                    <h3>اسم الحساب</h3>
+                    <p class="price">100 ر.س</p>
+                    <button class="remove-button">إزالة</button>
+                </div>
+            </div>
+            <p class="total">المجموع: 100 ر.س</p>
+            <a href="/checkout" class="cta-button">إتمام الشراء</a>
+        </section>
+
+        <section id="checkout" class="checkout">
+            <h2>إتمام الشراء</h2>
+            <form>
+                <label for="name">الاسم:</label>
+                <input type="text" id="name" required>
+
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" id="email" required>
+
+                <label for="address">العنوان:</label>
+                <input type="text" id="address" required>
+
+                <label for="payment">طريقة الدفع:</label>
+                <select id="payment">
+                    <option value="credit-card">بطاقة ائتمانية</option>
+                    <option value="paypal">PayPal</option>
+                </select>
+
+                <button type="submit" class="cta-button">تأكيد الشراء</button>
+            </form>
+        </section>
+
+        <section id="seller-dashboard" class="seller-dashboard">
+            <h2>لوحة تحكم البائع</h2>
+            <div class="seller-actions">
+                <a href="/add-product">إضافة حساب</a>
+                <a href="/manage-products">إدارة الحسابات</a>
+                <a href="/sales-history">سجل المبيعات</a>
+            </div>
+        </section>
+
+        <section id="admin-dashboard" class="admin-dashboard">
+            <h2>لوحة تحكم المشرف</h2>
+            <div class="admin-actions">
+                <a href="/manage-users">إدارة المستخدمين</a>
+                <a href="/approve-products">الموافقة على الحسابات</a>
+                <a href="/transaction-logs">سجلات المعاملات</a>
+            </div>
+        </section>
+
+        <section id="user-profile" class="user-profile">
+            <h2>الملف الشخصي</h2>
+            <div class="profile-info">
+                <p><strong>اسم المستخدم:</strong> JohnDoe</p>
+                <p><strong>البريد الإلكتروني:</strong> john.doe@example.com</p>
+            </div>
+        </section>
+
+        <section id="legal-pages" class="legal-pages">
+            <h2>الصفحات القانونية</h2>
+            <a href="/terms">شروط الاستخدام</a>
+            <a href="/privacy">سياسة الخصوصية</a>
+            <a href="/rules">قواعد النشر</a>
+            <a href="/disclaimer">إخلاء المسؤولية</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 متجر الحسابات الرقمية. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+    </html>
+```
+
